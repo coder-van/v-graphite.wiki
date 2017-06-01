@@ -1,0 +1,3 @@
+v-graphite 一个用Go实现的高性能Graphite版本。
+
+此版本只借鉴了Graphite有关时间序列的存储思想，在项目结构、功能和配置上都与Graphite Python版本有很大不同。
